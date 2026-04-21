@@ -1,0 +1,46 @@
+# ── colcon build artefacts ──────────────────────────────────────
+build/
+install/
+log/
+
+# ── Python bytecode ─────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyc
+
+# ── Python egg / dist ───────────────────────────────────────────
+*.egg-info/
+*.egg
+dist/
+*.dist-info/
+
+# ── ROS 2 / colcon generated files ──────────────────────────────
+COLCON_IGNORE
+.colcon_install_layout
+colcon_command_prefix_*.sh
+colcon_command_prefix_*.sh.env
+colcon_build.rc
+install.log
+
+# ── Gazebo / simulation cache ────────────────────────────────────
+.gazebo/
+~/.gazebo/
+*.world.backup
+
+# ── ROS logs & bags ─────────────────────────────────────────────
+*.bag
+*.db3
+*.mcap
+ros_*.log
+
+# ── IDE / editor ─────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ── OS noise ─────────────────────────────────────────────────────
+Thumbs.db
